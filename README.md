@@ -11,8 +11,6 @@
   - Spring Boot を GraalVM Native Image にして、AWS ECS Fargate＋Aurora DSQL で動かしています
 - **React / React Native（Expo）でのフロントエンド・モバイル開発**
   - 個人アプリのフロントを React Native（Expo）で作り直し、Web と iOS を同じコードで動かしています
-- **困りごとから作るアプリ開発**
-  - 「90日ペイン駆動開発」として、日々の困りごとを集めて機能に落とし、アプリにしています
 
 ## 🔥 100日チャレンジ (100 Days of Code 2026)
 
@@ -21,8 +19,6 @@
 
 - **Repository:** [100-days-of-code-2026](https://github.com/ruu2023/100-days-of-code-2026)
 - **Blog:** [100日チャレンジを始める理由](https://ruucode.com/100days-kickoff/)
-
-2026年11月からは延長戦として、困りごとを1日1つ集める「90日ペイン駆動開発」（Day 101〜190）に取り組んでいます。
 
 ## 📱 App Store で公開中のアプリ (iOS Apps)
 
